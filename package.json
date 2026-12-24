@@ -7,17 +7,12 @@
     "is_js": "^0.9.0",
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
-    "react-router-dom": "^5.1.2",
-    "react-scripts": "^3.3.0"
+    "react-router-dom": "^5.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
+    "start": "rsbuild dev",
+    "build": "rsbuild build && node cache.cjs",
+    "test": "node --test src/App.test.js"
   },
   "browserslist": {
     "production": [
@@ -30,5 +25,17 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@rsbuild/core": "2.3.10",
+    "@rsbuild/plugin-react": "2.1.1",
+    "playwright-core": "1.62.0",
+    "@rspack/core": "2.3.7",
+    "workbox-core": "7.4.1",
+    "workbox-routing": "7.4.1",
+    "workbox-precaching": "7.4.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }
